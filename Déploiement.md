@@ -1,6 +1,6 @@
 ### Client Android
 
-Pas de déploiement rapide pour l'instant; voir la page Développement.
+Pas de déploiement rapide pour l'instant, voir la page Développement.
 
 ### Cloud (backend + frontend)
 
