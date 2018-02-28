@@ -1,5 +1,3 @@
-## Déploiement
-
 ### Client Android
 
 + Cloner ce repository
