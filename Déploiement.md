@@ -9,6 +9,6 @@
 
 ### Cloud (backend + frontend)
 
-Non déployable avec les contraintes imposées pour le rendu final.
-Les raisons sont expliquées dans le fichier Limites demandé.
-Le déploiement développeur est quand même expliqué dans la partie Développement.
+Non déployable avec les contraintes imposées pour le rendu final.<br>
+Les raisons sont expliquées dans le fichier Limites demandé.<br>
+Le déploiement développeur est expliqué dans la partie Développement.<br>
