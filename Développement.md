@@ -1,3 +1,14 @@
+### Client Android
+
++ Cloner ce repository
++ Lancer Android Studio et importer le projet
++ Brancher le portable en USB
++ Autoriser les permissions de lecture de SMS dans les paramètres android
++ Lancer l'application sur un portable Android
++ Une fois le Cloud déployé, éditer le fichier app/src/main/java/unice/com/smsanalysis/JobSchedulerService.java pour modifier la fonction sendSmsDetails() en changeant l'adresse dans new MobileServiceClient("https://smsanalysisapp.azurewebsites.net", this); par l'adresse du serveur déployé
+
+### Cloud (backend + frontend)
+
 La façon la plus rapide de déployer le backend (coté serveur) et le frontend (affichage des informations) est de récupérer l'ensemble des services via Azure MarketPlace, mais pas de façon gratuite car non prévu pour et le temps de création d'un compte Marketplace (vérification des données personnelles, vérification des services, création du dossier) ne permet pas d'effectuer la livraison client prévue par Azure à temps pour la fin du bimestre. <br>
 La façon la plus simple en dehors du déploiement ci-dessus est de créer un compte Azure car une trop grosse partie dépend d'Azure pour déployer en local ou sur un container. <br>
 Les étapes pour déployer le backend/frontend Azure sont les suivantes : 
