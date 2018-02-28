@@ -1,5 +1,3 @@
-# Wiki du projet Sms-Analysis-App
-
 ## Présentation du projet
 
 Nom du Projet : Sms Analysis App <br>
