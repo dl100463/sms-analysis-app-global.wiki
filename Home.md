@@ -41,25 +41,3 @@ Le Projet est réalisable grâce à l'API Telephony.Sms.Conversations d'Android 
 ## Gestion de l'énergie
 
 La gestion de l'énergie étant un point important donné dans les guidelines de notre projet, nous avons utilisé une solution permettant une consommation minimum d'énergie. Ceci est possible grâce à l'utilisation de l'API 	android.app.job.JobScheduler ([Lien vers la doc](https://developer.android.com/reference/android/app/job/JobScheduler.html)). Cette Api permet de programmer un service android qui sera exécuté de manière régulière (ici nous faisons une mise à jour des sms de l'application toutes les 2 heures). Notre service gère également automatiquement la connexion réseau (la mise à jour ne se fait que si le smartphone est connecté) et la batterie (uniquement lorsque le smartphone est en charge). Ceci nous permet d'optimiser la gestion de l'énergie et des mises à jour de la base de donnée lors de l'utilisation de notre application.
-
-## Répartition des tâches
-
-### Loïc
-
-+ Backend :
-  + Récupération des données via un backend NodeJS
-  + Stockage dans une BD SQL après un premier traitement
-  + Machine Learning sur les données des SMS après nettoyage
-  + Interpretation des résultats et stockage dans une autre table de la BD
-+ Frontend : 
-  + Affichage des données après envoi sur le client affichant les résultats
-
-### Matthieu
-
-+ Client Android :
-  + Récuperation des données de la sonde système pour les SMS
-  + Construction des vecteurs utilisés par le Machine Learning dans une matrice
-  + Envoi des données vers le Cloud
-  + Gestion de la batterie et des connexions intermittentes
-+ Frontend : 
-  + Affichage responsive
