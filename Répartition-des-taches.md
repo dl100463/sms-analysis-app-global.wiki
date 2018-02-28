@@ -1,5 +1,3 @@
-## Répartition des tâches
-
 ### Loïc
 
 + Backend :
