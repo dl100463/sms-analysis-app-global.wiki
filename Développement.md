@@ -32,8 +32,16 @@ Les étapes pour déployer le backend/frontend Azure sont les suivantes :
     + Onglet App Services -> Ajouter -> Application Web -> Créer
     + Choisir le même groupe de ressources qu'au dessus
     + Choisir le même plan app service qu'au dessus
+    + Cloner en local le repository https://github.com/dl100463/azurecompute
+    + Changer l'adresse a la ligne 32 par l'adresse de l'App Service crée
+    + Push les fichiers dans un nouveau repository
+    + Dans les Options de déployement choisir Git -> entrer l'adresse du nouveau repository
   + Pour le Frontend : 
     + Onglet App Services -> Ajouter -> Application Web -> Créer
     + Choisir le même groupe de ressources qu'au dessus
     + Choisir le même plan app service qu'au dessus
+    + Cloner en local le repository https://github.com/dl100463/azurefront
+    + Changer l'adresse a la ligne 28 par l'adresse de l'App Service crée
+    + Push les fichiers dans un nouveau repository
+    + Dans les Options de déployement choisir Git -> entrer l'adresse du nouveau repository
 + (optionnel) Création d'une VM
